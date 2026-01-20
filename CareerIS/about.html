@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About CareerIS - Career Information System</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        /* Custom styles for About page */
+        :root {
+            --primary-color: #2c3e50;
+            --secondary-color: #3498db;
+            --accent-color: #e74c3c;
+            --light-color: #ecf0f1;
+            --dark-color: #1a252f;
+        }
+        
+        .hero-about {
+            background: linear-gradient(rgba(44, 62, 80, 0.9), rgba(44, 62, 80, 0.9)), url('https://images.unsplash.com/photo-1523050854058-8df90110c9f1?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 100px 0;
+            margin-top: 56px;
+        }
+        
+        .mission-card {
+            border-left: 5px solid var(--secondary-color);
+            padding-left: 20px;
+            margin: 30px 0;
+        }
+        
+        .team-card {
+            transition: transform 0.3s;
+            border: none;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        
+        .team-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .team-img {
+            width: 120px;
+            height: 120px;
+            object-fit: cover;
+            border: 5px solid white;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        
+        .timeline {
+            position: relative;
+            padding-left: 30px;
+            margin: 40px 0;
+        }
+        
+        .timeline::before {
+            content: '';
+            position: absolute;
+            left: 10px;
+            top: 0;
+            bottom: 0;
+            width: 2px;
+            background-color: var(--secondary-color);
+        }
+        
+        .timeline-item {
+            position: relative;
+            margin-bottom: 30px;
+        }
+        
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: -25px;
+            top: 5px;
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background-color: var(--secondary-color);
+            border: 3px solid white;
+            box-shadow: 0 0 0 3px var(--secondary-color);
+        }
+        
+        .navbar-brand {
+            font-weight: bold;
+            color: var(--primary-color) !important;
+        }
+        
+        .btn-primary {
+            background-color: var(--secondary-color);
+            border: none;
+        }
+        
+        .btn-primary:hover {
+            background-color: #2980b9;
+        }
+        
+        .footer {
+            background-color: var(--dark-color);
+            color: white;
+            padding: 40px 0;
+        }
+        
+        .value-box {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            height: 100%;
+            transition: all 0.3s;
+        }
+        
+        .value-box:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+        }
+        
+        .value-icon {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            background-color: var(--light-color);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+        }
+        
+        .value-icon i {
+            font-size: 24px;
+            color: var(--secondary-color);
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation Bar (Same as index.html) -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white fixed-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="fas fa-graduation-cap me-2"></i>
+                <span class="fw-bold">Career</span><span class="text-primary fw-bold">IS</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="about.html">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="features.html">Features</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="roles.html">User Roles</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-about">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto text-center">
+                    <h1 class="display-4 fw-bold mb-4">About CareerIS</h1>
+                    <p class="lead">Bridging the gap between academia and industry through technology</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Overview -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-4">
+                    <h2 class="fw-bold mb-4">What is CareerIS?</h2>
+                    <p class="mb-4">CareerIS (Career Information System) is a web-based platform designed to support career development within a university environment. The system connects students, alumni, and administrators through a centralized digital interface. Students can create profiles, explore internship opportunities, and upload or track their certifications. Alumni can maintain professional profiles, post internships, and guide students through mentorship opportunities.</p>
+                    <p class="mb-4">Administrators manage user accounts, approve certifications, and monitor system activities to ensure data integrity. The platform aims to streamline university-industry interactions, enhance student employability, and strengthen the professional engagement of alumni within the academic community.</p>
+                    <a href="features.html" class="btn btn-primary">
+                        <i class="fas fa-bars me-2"></i> Explore Features
+                    </a>
+                </div>
+                <div class="col-lg-6">
+                    <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" 
+                         alt="CareerIS Platform" 
+                         class="img-fluid rounded shadow-lg">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mission & Vision -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold mb-3">Our Mission & Vision</h2>
+                <p class="text-muted">Driving career development in the digital age</p>
+            </div>
+            
+            <div class="row">
+                <div class="col-lg-6 mb-4">
+                    <div class="mission-card">
+                        <h3 class="mb-3"><i class="fas fa-bullseye text-primary me-2"></i> Our Mission</h3>
+                        <p>To create a seamless digital bridge between university students and professional opportunities by leveraging alumni networks and industry partnerships, thereby enhancing employability and career readiness.</p>
+                    </div>
+                </div>
+                <div class="col-lg-6 mb-4">
+                    <div class="mission-card">
+                        <h3 class="mb-3"><i class="fas fa-eye text-primary me-2"></i> Our Vision</h3>
+                        <p>To become the standard career management platform for universities worldwide, transforming how educational institutions prepare students for successful professional lives through technology-enabled connections.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Core Values -->
+    <section class="py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold mb-3">Our Core Values</h2>
+                <p class="text-muted">Principles that guide our platform development</p>
+            </div>
+            
+            <div class="row">
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="value-box text-center">
+                        <div class="value-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <h4>Collaboration</h4>
+                        <p>Fostering meaningful connections between students, alumni, and industry professionals.</p>
+                    </div>
+                </div>
+                
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="value-box text-center">
+                        <div class="value-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <h4>Trust & Security</h4>
+                        <p>Ensuring data privacy and secure interactions for all platform users.</p>
+                    </div>
+                </div>
+                
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="value-box text-center">
+                        <div class="value-icon">
+                            <i class="fas fa-lightbulb"></i>
+                        </div>
+                        <h4>Innovation</h4>
+                        <p>Continuously evolving to meet the changing needs of the job market.</p>
+                    </div>
+                </div>
+                
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="value-box text-center">
+                        <div class="value-icon">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <h4>Education-First</h4>
+                        <p>Prioritizing student development and learning outcomes above all.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Development Timeline -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold mb-3">Project Development Timeline</h2>
+                <p class="text-muted">From concept to implementation</p>
+            </div>
+            
+            <div class="timeline">
+                <div class="timeline-item">
+                    <h4>Phase 1: Research & Planning</h4>
+                    <p class="text-muted">Month 1-2</p>
+                    <p>Conducted market research, identified pain points in existing career services, and defined project scope.</p>
+                </div>
+                
+                <div class="timeline-item">
+                    <h4>Phase 2: System Design</h4>
+                    <p class="text-muted">Month 3</p>
+                    <p>Created wireframes, database schema, and system architecture. Defined user roles and workflows.</p>
+                </div>
+                
+                <div class="timeline-item">
+                    <h4>Phase 3: Static Prototype</h4>
+                    <p class="text-muted">Month 4</p>
+                    <p>Developed HTML/CSS/JavaScript prototype to present the concept to stakeholders and industry visitors.</p>
+                </div>
+                
+                <div class="timeline-item">
+                    <h4>Phase 4: Backend Development</h4>
+                    <p class="text-muted">Month 5-6</p>
+                    <p>Implementing Django backend with CRUD operations, authentication, and database integration.</p>
+                </div>
+                
+                <div class="timeline-item">
+                    <h4>Phase 5: Testing & Deployment</h4>
+                    <p class="text-muted">Month 7-8</p>
+                    <p>User testing, bug fixing, and final deployment for university use.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technology Stack -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold mb-3">Technology Stack</h2>
+                <p class="text-muted">Modern tools for a modern solution</p>
+            </div>
+            
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100 border-0 bg-white p-4">
+                        <h4 class="mb-3"><i class="fas fa-code text-primary me-2"></i> Frontend</h4>
+                        <ul class="list-unstyled">
+                            <li class="mb-2"><i class="fas fa-check text-success me-2"></i> HTML5</li>
+                            <li class="mb-2"><i class="fas fa-check text-success me-2"></i> CSS3 with Bootstrap 5</li>
+                            <li class="mb-2"><i class="fas fa-check text-success me-2"></i> JavaScript (ES6+)</li>
+                            <li><i class="fas fa-check text-success me-2"></i> Font Awesome Icons</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100 border-0 bg-white p-4">
+                        <h4 class="mb-3"><i class="fas fa-server text-primary me-2"></i> Backend</h4>
+                        <ul class="list-unstyled">
+                            <li class="mb-2"><i class="fas fa-check text-success me-2"></i> Python</li>
+                            <li class="mb-2"><i class="fas fa-check text-success me-2"></i> Django Framework</li>
+                            <li class="mb-2"><i class="fas fa-check text-success me-2"></i> Django REST Framework</li>
+                            <li><i class="fas fa-check text-success me-2"></i> SQLite / MySQL</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100 border-0 bg-white p-4">
+                        <h4 class="mb-3"><i class="fas fa-tools text-primary me-2"></i> Tools & Deployment</h4>
+                        <ul class="list-unstyled">
+                            <li class="mb-2"><i class="fas fa-check text-success me-2"></i> VS Code</li>
+                            <li class="mb-2"><i class="fas fa-check text-success me-2"></i> Git & GitHub</li>
+                            <li class="mb-2"><i class="fas fa-check text-success me-2"></i> Heroku / AWS</li>
+                            <li><i class="fas fa-check text-success me-2"></i> Responsive Design</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer (Same as index.html) -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <h4 class="mb-3">
+                        <i class="fas fa-graduation-cap me-2"></i>
+                        <span class="fw-bold">Career</span><span class="text-primary fw-bold">IS</span>
+                    </h4>
+                    <p>A comprehensive Career Information System designed for modern universities to connect students, alumni, and industry partners.</p>
+                </div>
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h5 class="mb-3">Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="index.html" class="text-white-50 text-decoration-none">Home</a></li>
+                        <li class="mb-2"><a href="about.html" class="text-white-50 text-decoration-none">About</a></li>
+                        <li class="mb-2"><a href="features.html" class="text-white-50 text-decoration-none">Features</a></li>
+                        <li><a href="contact.html" class="text-white-50 text-decoration-none">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h5 class="mb-3">Portals</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none">Alumni Portal</a></li>
+                        <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none">Internship Portal</a></li>
+                        <li><a href="#" class="text-white-50 text-decoration-none">Certification Portal</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 mb-4">
+                    <h5 class="mb-3">Contact Info</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><i class="fas fa-university me-2"></i>Jinnah Universiy for Women</li>
+                        <li class="mb-2"><i class="fas fa-map-marker-alt me-2"></i> Niazmabad, Block 5</li>
+                        <li><i class="fas fa-envelope me-2"></i> info@careeris.edu</li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="bg-white-50">
+            <div class="text-center pt-3">
+                <p class="mb-0">© 2026 CareerIS - Career Information System. Final Year Project.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="js/script.js"></script>
+</body>
+</html>

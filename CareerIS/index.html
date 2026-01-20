@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CareerIS - Career Information System</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        /* Custom styles for CareerIS */
+        :root {
+            --primary-color: #2c3e50;
+            --secondary-color: #3498db;
+            --accent-color: #e74c3c;
+            --light-color: #ecf0f1;
+            --dark-color: #1a252f;
+        }
+        
+        .hero-section {
+            background: linear-gradient(rgba(44, 62, 80, 0.9), rgba(44, 62, 80, 0.9)), url('https://images.unsplash.com/photo-1523050854058-8df90110c9f1?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 100px 0;
+            margin-top: 56px;
+        }
+        
+        .feature-card {
+            transition: transform 0.3s;
+            border: none;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            height: 100%;
+        }
+        
+        .feature-card:hover {
+            transform: translateY(-10px);
+        }
+        
+        .icon-box {
+            width: 70px;
+            height: 70px;
+            border-radius: 50%;
+            background-color: var(--secondary-color);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+        }
+        
+        .icon-box i {
+            font-size: 30px;
+            color: white;
+        }
+        
+        .navbar-brand {
+            font-weight: bold;
+            color: var(--primary-color) !important;
+        }
+        
+        .btn-primary {
+            background-color: var(--secondary-color);
+            border: none;
+            padding: 10px 25px;
+        }
+        
+        .btn-primary:hover {
+            background-color: #2980b9;
+        }
+        
+        .footer {
+            background-color: var(--dark-color);
+            color: white;
+            padding: 40px 0;
+        }
+        
+        .stat-number {
+            font-size: 2.5rem;
+            font-weight: bold;
+            color: var(--secondary-color);
+        }
+        
+        .stat-label {
+            color: var(--primary-color);
+            font-weight: 500;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white fixed-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="fas fa-graduation-cap me-2"></i>
+                <span class="fw-bold">Career</span><span class="text-primary fw-bold">IS</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="features.html">Features</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="roles.html">User Roles</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <h1 class="display-4 fw-bold mb-4">Welcome to CareerIS</h1>
+                    <p class="lead mb-4">An integrated Career Information System connecting students, alumni, and industry opportunities through a unified university platform.</p>
+                    <div class="d-flex gap-3">
+                        <a href="features.html" class="btn btn-primary btn-lg">
+                            <i class="fas fa-bars me-2"></i> Explore Features
+                        </a>
+                        <a href="about.html" class="btn btn-outline-light btn-lg">
+                            <i class="fas fa-info-circle me-2"></i> Learn More
+                        </a>
+                    </div>
+                </div>
+                <div class="col-lg-6 text-center">
+                    <img src="https://images.unsplash.com/photo-1553877522-43269d4ea984?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" 
+                         alt="CareerIS Platform" 
+                         class="img-fluid rounded shadow-lg">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <div class="row text-center">
+                <div class="col-md-3 mb-4">
+                    <div class="stat-number">3</div>
+                    <div class="stat-label">Integrated Portals</div>
+                </div>
+                <div class="col-md-3 mb-4">
+                    <div class="stat-number">1000+</div>
+                    <div class="stat-label">Active Users</div>
+                </div>
+                <div class="col-md-3 mb-4">
+                    <div class="stat-number">500+</div>
+                    <div class="stat-label">Internships</div>
+                </div>
+                <div class="col-md-3 mb-4">
+                    <div class="stat-number">200+</div>
+                    <div class="stat-label">Alumni Partners</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Overview -->
+    <section class="py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold mb-3">Our Three Core Platforms</h2>
+                <p class="text-muted">Designed to bridge the gap between academia and industry</p>
+            </div>
+            
+            <div class="row">
+                <!-- Alumni Portal -->
+                <div class="col-lg-4 mb-4">
+                    <div class="feature-card card p-4">
+                        <div class="icon-box">
+                            <i class="fas fa-user-graduate"></i>
+                        </div>
+                        <h3 class="text-center mb-3">Alumni Portal</h3>
+                        <p class="text-center text-muted">Connect with graduated students who can mentor, hire, and guide current students.</p>
+                        <ul class="list-unstyled mt-3">
+                            <li class="mb-2"><i class="fas fa-check-circle text-success me-2"></i> Profile Creation & Management</li>
+                            <li class="mb-2"><i class="fas fa-check-circle text-success me-2"></i> Alumni Directory Search</li>
+                            <li class="mb-2"><i class="fas fa-check-circle text-success me-2"></i> Job Posting for Students</li>
+                            <li><i class="fas fa-check-circle text-success me-2"></i> University News Updates</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <!-- Internship Portal -->
+                <div class="col-lg-4 mb-4">
+                    <div class="feature-card card p-4">
+                        <div class="icon-box">
+                            <i class="fas fa-briefcase"></i>
+                        </div>
+                        <h3 class="text-center mb-3">Internship Portal</h3>
+                        <p class="text-center text-muted">Find and apply for internships posted by companies and alumni partners.</p>
+                        <ul class="list-unstyled mt-3">
+                            <li class="mb-2"><i class="fas fa-check-circle text-success me-2"></i> Internship Listings & Search</li>
+                            <li class="mb-2"><i class="fas fa-check-circle text-success me-2"></i> Resume/CV Upload</li>
+                            <li class="mb-2"><i class="fas fa-check-circle text-success me-2"></i> One-Click Applications</li>
+                            <li><i class="fas fa-check-circle text-success me-2"></i> Application Status Tracking</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <!-- Certification Portal -->
+                <div class="col-lg-4 mb-4">
+                    <div class="feature-card card p-4">
+                        <div class="icon-box">
+                            <i class="fas fa-certificate"></i>
+                        </div>
+                        <h3 class="text-center mb-3">Certification Portal</h3>
+                        <p class="text-center text-muted">Showcase your skills with verified certificates from courses and workshops.</p>
+                        <ul class="list-unstyled mt-3">
+                            <li class="mb-2"><i class="fas fa-check-circle text-success me-2"></i> Certificate Upload (PDF/Image)</li>
+                            <li class="mb-2"><i class="fas fa-check-circle text-success me-2"></i> Admin Verification System</li>
+                            <li class="mb-2"><i class="fas fa-check-circle text-success me-2"></i> Certificate Download</li>
+                            <li><i class="fas fa-check-circle text-success me-2"></i> Certificate Management</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold mb-3">How CareerIS Works</h2>
+                <p class="text-muted">Simple process for maximum impact</p>
+            </div>
+            
+            <div class="row">
+                <div class="col-lg-3 col-md-6 mb-4 text-center">
+                    <div class="bg-white rounded-circle d-inline-flex align-items-center justify-content-center mb-3" style="width: 80px; height: 80px; border: 3px solid var(--secondary-color);">
+                        <span class="h3 fw-bold text-primary">1</span>
+                    </div>
+                    <h4>Register</h4>
+                    <p>Students, alumni, and admins create their accounts with role-specific access.</p>
+                </div>
+                
+                <div class="col-lg-3 col-md-6 mb-4 text-center">
+                    <div class="bg-white rounded-circle d-inline-flex align-items-center justify-content-center mb-3" style="width: 80px; height: 80px; border: 3px solid var(--secondary-color);">
+                        <span class="h3 fw-bold text-primary">2</span>
+                    </div>
+                    <h4>Build Profile</h4>
+                    <p>Complete your profile with academic details, skills, and career interests.</p>
+                </div>
+                
+                <div class="col-lg-3 col-md-6 mb-4 text-center">
+                    <div class="bg-white rounded-circle d-inline-flex align-items-center justify-content-center mb-3" style="width: 80px; height: 80px; border: 3px solid var(--secondary-color);">
+                        <span class="h3 fw-bold text-primary">3</span>
+                    </div>
+                    <h4>Connect & Apply</h4>
+                    <p>Students connect with alumni, apply for internships, and upload certificates.</p>
+                </div>
+                
+                <div class="col-lg-3 col-md-6 mb-4 text-center">
+                    <div class="bg-white rounded-circle d-inline-flex align-items-center justify-content-center mb-3" style="width: 80px; height: 80px; border: 3px solid var(--secondary-color);">
+                        <span class="h3 fw-bold text-primary">4</span>
+                    </div>
+                    <h4>Grow Career</h4>
+                    <p>Get hired, build networks, and track career progression all in one place.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold mb-3">What Users Say</h2>
+                <p class="text-muted">Hear from our students and alumni</p>
+            </div>
+            
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <div class="card p-4 h-100">
+                        <div class="d-flex align-items-center mb-3">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" 
+                                 class="rounded-circle me-3" 
+                                 alt="Student" 
+                                 width="60" 
+                                 height="60">
+                            <div>
+                                <h5 class="mb-0">Alex Johnson</h5>
+                                <p class="text-muted mb-0">Computer Science Student</p>
+                            </div>
+                        </div>
+                        <p class="mb-0">"CareerIS helped me land my dream internship at a tech startup. The alumni network was incredibly supportive!"</p>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 mb-4">
+                    <div class="card p-4 h-100">
+                        <div class="d-flex align-items-center mb-3">
+                            <img src="https://images.unsplash.com/photo-1494790108755-2616b786d4d3?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" 
+                                 class="rounded-circle me-3" 
+                                 alt="Alumni" 
+                                 width="60" 
+                                 height="60">
+                            <div>
+                                <h5 class="mb-0">Sarah Miller</h5>
+                                <p class="text-muted mb-0">Software Engineer, 2018 Alumni</p>
+                            </div>
+                        </div>
+                        <p class="mb-0">"As an alumna, I love giving back by posting internships and mentoring students. CareerIS makes it so easy!"</p>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 mb-4">
+                    <div class="card p-4 h-100">
+                        <div class="d-flex align-items-center mb-3">
+                            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" 
+                                 class="rounded-circle me-3" 
+                                 alt="Industry Partner" 
+                                 width="60" 
+                                 height="60">
+                            <div>
+                                <h5 class="mb-0">David Chen</h5>
+                                <p class="text-muted mb-0">HR Manager, TechCorp</p>
+                            </div>
+                        </div>
+                        <p class="mb-0">"We've hired 5 interns through CareerIS this year. The quality of candidates is consistently excellent."</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="py-5 bg-primary text-white">
+        <div class="container text-center">
+            <h2 class="fw-bold mb-4">Ready to Transform University Career Services?</h2>
+            <p class="lead mb-4">Join CareerIS today and bridge the gap between students, alumni, and industry opportunities.</p>
+            <a href="contact.html" class="btn btn-light btn-lg">
+                <i class="fas fa-envelope me-2"></i> Contact Us
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <h4 class="mb-3">
+                        <i class="fas fa-graduation-cap me-2"></i>
+                        <span class="fw-bold">Career</span><span class="text-primary fw-bold">IS</span>
+                    </h4>
+                    <p>A comprehensive Career Information System designed for modern universities to connect students, alumni, and industry partners.</p>
+                </div>
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h5 class="mb-3">Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="index.html" class="text-white-50 text-decoration-none">Home</a></li>
+                        <li class="mb-2"><a href="about.html" class="text-white-50 text-decoration-none">About</a></li>
+                        <li class="mb-2"><a href="features.html" class="text-white-50 text-decoration-none">Features</a></li>
+                        <li><a href="contact.html" class="text-white-50 text-decoration-none">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h5 class="mb-3">Portals</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="features.html#alumni" class="text-white-50 text-decoration-none">Alumni Portal</a></li>
+                        <li class="mb-2"><a href="features.html#internship" class="text-white-50 text-decoration-none">Internship Portal</a></li>
+                        <li><a href="features.html#certification" class="text-white-50 text-decoration-none">Certification Portal</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 mb-4">
+                    <h5 class="mb-3">Contact Info</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><i class="fas fa-university me-2"></i> Jinnah university for women</li>
+                        <li class="mb-2"><i class="fas fa-map-marker-alt me-2"></i> Niazmabad, Block 5</li>
+                        <li><i class="fas fa-envelope me-2"></i> info@careeris.edu</li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="bg-white-50">
+            <div class="text-center pt-3">
+                <p class="mb-0">© 2026 CareerIS - Career Information System. Final Year Project.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="js/script.js"></script>
+</body>
+</html>
